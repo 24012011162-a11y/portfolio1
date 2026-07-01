@@ -1,0 +1,25 @@
+<nav>
+  <a class="logo" href="index.html">Yogi <span>Ashutosh</span></a>
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li class="has-dropdown"><a href="#">Work ▾</a>
+      <ul class="dropdown">
+        <li><a href="mission.html">Mission</a></li>
+        <li><a href="rupantaran.html">Rupantaran Yatra</a></li>
+        <li><a href="wellness.html">Vedic Wellness Centre</a></li>
+      </ul>
+    </li>
+    <li class="has-dropdown"><a href="#">Recognition ▾</a>
+      <ul class="dropdown">
+        <li><a href="awards.html">Honours &amp; Awards</a></li>
+        <li><a href="achievements.html">Achievements</a></li>
+        <li><a href="media.html">Media Coverage</a></li>
+      </ul>
+    </li>
+    <li><a href="blog.html">Blog</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+  <button class="mobile-toggle">☰</button>
+  <a href="contact.html" class="nav-btn">Connect</a>
+</nav>

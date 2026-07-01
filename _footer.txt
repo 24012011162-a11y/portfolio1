@@ -1,0 +1,33 @@
+<footer>
+  <div class="footer-grid">
+    <div>
+      <span class="footer-logo">Yogi <span>Ashutosh</span></span>
+      <p class="footer-desc">Siddha Yogi, Kaya Yogi, Motivational Speaker &amp; Prison Reformist. 30+ years of service to India through yoga and Vedic wisdom.</p>
+    </div>
+    <div>
+      <div class="footer-col-title">Pages</div>
+      <ul class="footer-col-list">
+        <li><a href="about.html">About</a></li>
+        <li><a href="mission.html">Mission</a></li>
+        <li><a href="rupantaran.html">Rupantaran Yatra</a></li>
+        <li><a href="wellness.html">Vedic Wellness Centre</a></li>
+        <li><a href="blog.html">Blog</a></li>
+      </ul>
+    </div>
+    <div>
+      <div class="footer-col-title">Recognition</div>
+      <ul class="footer-col-list">
+        <li><a href="awards.html">Honours &amp; Awards</a></li>
+        <li><a href="achievements.html">Achievements</a></li>
+        <li><a href="media.html">Media Coverage</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <div class="footer-copy">© 2026 Adi Shankaracharya Vedic Foundation · Rishikesh, Uttarakhand</div>
+    <div class="footer-copy">ashutoshyogi92@gmail.com · +91 98101 26656</div>
+  </div>
+</footer>
+<button id="back-to-top">↑</button>
+<script src="script.js"></script>
